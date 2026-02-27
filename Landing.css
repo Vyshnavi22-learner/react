@@ -1,0 +1,44 @@
+.page {
+  background-image: url('https://t3.ftcdn.net/jpg/13/59/83/18/360_F_1359831823_QEELMdG8wCnj56YmmjQWnukbCconMaFd.jpg'); 
+  background-size: cover;      
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;          
+  display: flex;         
+  flex-direction: column;  
+  justify-content: center;
+  align-items: center;    
+  text-align: center;  
+}   
+.page h1 {
+  font-size: 100px;         
+  color:darkblue;          
+  margin-top: 10px;        
+  margin-bottom: 10px;     
+}
+
+
+.page p {
+  font-size: 30px;
+  color:red;          
+  margin-bottom: 30px;    
+  font-weight: bold;
+  text-align:center;
+}
+
+
+.enter {
+  padding: 25px 45px;
+  font-size: 28px;
+  background-color: #88212d; 
+  color:white;
+  border: none;
+  border-radius: 50px;      
+  cursor: pointer;
+   
+}
+
+.enter:hover {
+  background-color: #4c8821;
+color:white;  
+}

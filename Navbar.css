@@ -1,0 +1,35 @@
+nav {
+  background-color: darkblue;
+  height: 100px;            
+  display: flex;
+  align-items: center;     
+  padding: 10px 20px;
+  
+}
+nav img {
+  width: 40px;         
+  height: 40px;         
+  border-radius: 50%;  
+  margin-right: 10px;   
+}
+
+nav b {
+  color: white;
+  margin-right: auto;
+  font-size: 40px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 20px;
+  font-size:20px;
+}
+
+nav a:hover {
+  color: yellow;
+
+ 
+
+
+}

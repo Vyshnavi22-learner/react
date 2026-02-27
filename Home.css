@@ -1,0 +1,11 @@
+.new{
+    background-image: url('https://t3.ftcdn.net/jpg/13/59/83/18/360_F_1359831823_QEELMdG8wCnj56YmmjQWnukbCconMaFd.jpg'); 
+    background-repeat:no-repeat;
+     height: 100vh;          
+  display: flex;         
+  flex-direction: column;  
+  justify-content: center;
+  align-items: center;    
+  text-align: center; 
+  background-size:cover;
+}
